@@ -1,0 +1,20 @@
+[
+  {
+    "product": "Your Service A",
+    "method": "GET",
+    "url": "/apis/your-service/v1/some/endpoint",
+    "token_type": "With Origin Token"
+  },
+  {
+    "product": "Your Service A",
+    "method": "POST",
+    "url": "/apis/your-service/v1/another/endpoint",
+    "token_type": "No Origin Token"
+  },
+  {
+    "product": "Your Service B",
+    "method": "GET",
+    "url": "/v1/some-other-service/resource/list",
+    "token_type": "With Origin Token"
+  }
+]
